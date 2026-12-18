@@ -1,93 +1,289 @@
-<!-- html/project.html -->
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Anes Kadric - Projects</title>
-  <link rel="stylesheet" href="./css/style1.css">
-  <link rel="stylesheet" href="./css/mobile.css">
-  <script src="./js/features.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Anes Kadric | Projects</title>
+
+    <link rel="stylesheet" href="portfolio.css">
+    <script src="portfolio.js" defer></script>
 </head>
+
 <body>
-  <header class="header">
-    <h1>Anes Kadric</h1>
-    <p><a href="mailto:kadrica@uindy.edu">kadrica@uindy.edu</a> | 513-641-8880</p>
-    <button id="darkModeToggle">🌙 Dark Mode</button>
-  </header>
 
-  <nav class="menu" role="tablist">
-    <a href="index.html" class="menu-item" data-tab="info" role="tab">Info</a>
-    <a href="project.html" class="menu-item active" data-tab="project" role="tab">Projects</a>
-    <a href="hobby.html" class="menu-item" data-tab="hobby" role="tab">Hobbies</a>
-  </nav>
+    <header>
+        <nav>
+            <a class="brand" href="index.html">AK<span>.</span></a>
 
-  <main class="content">
-    <section id="project-tab" class="tab-content active" role="tabpanel">
-      <div class="image-section">
-      </div>
-      <div class="text-section">
-        <h2 id="typingText"></h2>
+            <div class="navlinks">
+                <a href="index.html">About</a>
+                <a href="project.html" aria-current="page">Projects</a>
+                <a href="hobby.html">Athletics & Interests</a>
+                <a href="mailto:kadrica@uindy.edu">Contact</a>
+            </div>
 
-        <p class="desktop-text">Projects, education, and work experience from my Computer Science career.</p>
-        <p class="mobile-text">My CS projects & experience.</p>
+            <button id="theme" aria-label="Toggle dark mode">◐</button>
+        </nav>
+    </header>
 
-        <div id="quoteBox">Click the button to get a motivational quote.</div>
-        <button id="quoteBtn">New Quote</button>
+    <main>
 
+        <section class="intro">
+            <p class="eyebrow">MY TECHNICAL EXPERIENCE</p>
 
-        <h3>Current Time</h3>
-        <div id="clock"></div>
+            <h1>Projects<span>.</span></h1>
 
-        <h3>Customize Theme</h3>
-        <label for="colorPicker">Choose Theme Color:</label>
-        <input type="color" id="colorPicker" value="#d32f2f">
+            <p class="lead">
+                Software Development, Artificial Intelligence,
+                Optimization & Web Development.
+            </p>
 
-        <h3>Highlighted Projects</h3>
+            <p>
+                A collection of my academic and personal projects
+                demonstrating my technical skills, creativity,
+                and problem-solving abilities.
+            </p>
 
-        <div class="card">
-          <h3>🃏 Custom Card Game Simulation</h3>
-          <p>Developed an original card game in C++ as a personal project.</p>
-          <ul>
-            <li><strong>Game Mechanics:</strong> Built a 34-card draw pile including two jokers for added selection, and a "splitter" mechanic that gives players strategic choices each turn.</li>
-            <li><strong>Objective:</strong> Players aim to maximize the total value of their hand, promoting critical thinking and careful hand management.</li>
-            <li><strong>Outcome:</strong> Players compete across rounds until the draw pile is exhausted — the highest total card value wins.</li>
-          </ul>
+            <a class="primary"
+               href="https://github.com/aneskadric"
+               target="_blank" rel="noopener">
+                Explore My GitHub ↗
+            </a>
+        </section>
+
+        <!-- Featured Capstone Project -->
+        <section>
+            <p class="eyebrow">FEATURED PROJECT</p>
+            <h2>Senior Capstone</h2>
+
+            <article class="card">
+                <h3>Course Scheduling Optimization</h3>
+
+                <p class="meta">
+                    University of Indianapolis | Fall 2026
+                </p>
+
+                <p>
+                    Developed scheduling solutions to improve university
+                    course scheduling, reduce conflicts, and improve
+                    classroom utilization.
+                </p>
+
+                <h3>Project Contributions</h3>
+
+                <ul>
+                    <li>
+                        <strong>Algorithm Development:</strong>
+                        Implemented genetic and constraint-based
+                        scheduling algorithms using Python.
+                    </li>
+
+                    <li>
+                        <strong>Constraint Management:</strong>
+                        Evaluated professor availability, classroom
+                        capacity, course conflicts, and scheduling requirements.
+                    </li>
+
+                    <li>
+                        <strong>Optimization & Analysis:</strong>
+                        Generated and evaluated multiple feasible schedules
+                        using penalty-based scoring.
+                    </li>
+
+                    <li>
+                        <strong>Testing:</strong>
+                        Tested scheduling solutions using 10 courses,
+                        four classrooms, and six time blocks.
+                    </li>
+                </ul>
+
+                <div class="tags">
+                    <span>Python</span>
+                    <span>Genetic Algorithms</span>
+                    <span>Constraint Programming</span>
+                    <span>Optimization</span>
+                    <span>Data Analysis</span>
+                    <span>Team Collaboration</span>
+                </div>
+            </article>
+        </section>
+
+        <!-- Project Collection -->
+        <section>
+            <p class="eyebrow">SOFTWARE & DEVELOPMENT</p>
+            <h2>Project Portfolio</h2>
+
+            <div class="grid projects">
+
+                <!-- Board Game -->
+                <article class="card">
+                    <p class="eyebrow">01 / SOFTWARE DEVELOPMENT</p>
+
+                    <h3>Custom Board Game Simulation</h3>
+
+                    <p class="meta">Personal Project | C++</p>
+
+                    <p>
+                        Developed a 7x7 island-themed board game
+                        using object-oriented programming and
+                        multiple data structures.
+                    </p>
+
+                    <ul>
+                        <li>Designed modular classes and gameplay mechanics.</li>
+                        <li>Implemented linked lists, stacks, queues, and 2D arrays.</li>
+                        <li>Managed hazards, treasures, and player turns.</li>
+                        <li>Implemented game logic and memory management.</li>
+                    </ul>
+
+                    <div class="tags">
+                        <span>C++</span>
+                        <span>OOP</span>
+                        <span>Data Structures</span>
+                        <span>Algorithms</span>
+                    </div>
+                </article>
+
+                <!-- Card Game -->
+                <article class="card">
+                    <p class="eyebrow">02 / SOFTWARE DEVELOPMENT</p>
+
+                    <h3>Custom Card Game Simulation</h3>
+
+                    <p class="meta">Personal Project | C++</p>
+
+                    <p>
+                        Developed an original strategy-based card game
+                        that challenges players to maximize the value
+                        of their hands.
+                    </p>
+
+                    <ul>
+                        <li>Created a 34-card draw pile including two jokers.</li>
+                        <li>Implemented a splitter mechanic for strategic decisions.</li>
+                        <li>Designed scoring and turn-based gameplay.</li>
+                        <li>Applied object-oriented programming concepts.</li>
+                    </ul>
+
+                    <div class="tags">
+                        <span>C++</span>
+                        <span>Game Logic</span>
+                        <span>Problem-Solving</span>
+                    </div>
+                </article>
+
+                <!-- Portfolio Website -->
+                <article class="card">
+                    <p class="eyebrow">03 / WEB DEVELOPMENT</p>
+
+                    <h3>Personal Portfolio Website</h3>
+
+                    <p class="meta">
+                        CSCI 310: GUI & Game Development | Fall 2025
+                    </p>
+
+                    <p>
+                        Designed and developed a responsive personal
+                        website showcasing my technical skills,
+                        programming projects, and professional background.
+                    </p>
+
+                    <ul>
+                        <li>Developed a responsive user interface.</li>
+                        <li>Utilized APIs for website functionality and data retrieval.</li>
+                        <li>Created interactive web pages.</li>
+                        <li>Implemented responsive layouts for multiple devices.</li>
+                        <li>Deployed the website using GitHub Pages.</li>
+                    </ul>
+
+                    <div class="tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>APIs</span>
+                        <span>GitHub Pages</span>
+                    </div>
+
+                    <div class="actions">
+                        <a class="secondary" href="index.html">
+                            View Website →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Mini Golf Game -->
+                <article class="card">
+                    <p class="eyebrow">04 / GAME DEVELOPMENT</p>
+
+                    <h3>Mini Golf Maze — 3D Web Game</h3>
+
+                    <p class="meta">
+                        CSCI 310: GUI & Game Development | Fall 2025
+                    </p>
+
+                    <p>
+                        Developed an interactive 3D mini golf simulation
+                        using A-Frame, custom physics, camera movement,
+                        and a scoring system.
+                    </p>
+
+                    <ul>
+                        <li>Implemented collision detection.</li>
+                        <li>Developed ball velocity decay and bounce logic.</li>
+                        <li>Created custom physics without external physics libraries.</li>
+                        <li>Implemented dynamic camera tracking.</li>
+                        <li>Created a playable course with a heads-up display.</li>
+                    </ul>
+
+                    <div class="tags">
+                        <span>JavaScript</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>A-Frame</span>
+                        <span>Three.js</span>
+                        <span>3D Development</span>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- GitHub Section -->
+        <section>
+            <article class="card">
+                <p class="eyebrow">EXPLORE MORE</p>
+
+                <h2>My GitHub</h2>
+
+                <p>
+                    Visit my GitHub profile to explore my repositories,
+                    programming projects, and continued development
+                    as a computer science professional.
+                </p>
+
+                <a class="primary"
+                   href="https://github.com/aneskadric"
+                   target="_blank" rel="noopener">
+                    Visit GitHub ↗
+                </a>
+            </article>
+        </section>
+
+    </main>
+
+    <footer>
+        <strong>Anes Kadric</strong>
+
+        <div class="links">
+            <a href="https://www.linkedin.com/in/anes-kadric-88367232a">LinkedIn</a>
+            <a href="https://github.com/aneskadric">GitHub</a>
+            <a href="mailto:kadrica@uindy.edu">Email</a>
         </div>
 
-        <div class="card">
-          <h3>🏝️ Custom Board Game Simulation</h3>
-          <p>Developed a 7x7 island-themed board game in C++ as a personal project.</p>
-          <ul>
-            <li><strong>Data Structures:</strong> Designed modular classes and implemented gameplay mechanics using linked lists, stacks, queues, and 2D arrays.</li>
-            <li><strong>Game Logic &amp; Memory Management:</strong> Managed hazards, treasures, and player turns with efficient game logic and proper memory handling throughout.</li>
-          </ul>
-        </div>
+        <small>© 2026 Anes Kadric. All rights reserved.</small>
+    </footer>
 
-        <div class="card">
-          <h3>🌐 Personal Portfolio Website</h3>
-          <p><em>CSCI 310: GUI &amp; Game Development, Fall 2025</em></p>
-          <ul>
-            <li>Created and hosted a personal website at <a href="https://aneskadric.github.io" target="_blank">aneskadric.github.io</a> showcasing projects, skills, and background.</li>
-            <li>Built using HTML, CSS, and JavaScript, following responsive design principles and course project specifications.</li>
-          </ul>
-        </div>
-
-        <div class="card">
-          <h3>⛳ Mini Golf Maze – 3D Web Game</h3>
-          <p><em>CSCI 310: GUI &amp; Game Development, Fall 2025</em></p>
-          <ul>
-            <li>Developed an interactive 3D mini golf simulation using A-Frame (built on Three.js) with custom physics, camera movement, and a full scoring system.</li>
-            <li>Implemented collision detection, ball velocity decay, and bounce logic entirely without external physics libraries.</li>
-            <li>Designed and coded all game logic in HTML, CSS, and JavaScript within a single-page structure.</li>
-            <li>Created a complete playable web-based course with dynamic camera tracking and a heads-up display (HUD).</li>
-          </ul>
-        </div>
-
-      </div>
-    </section>
-  </main>
-
-  <button id="scrollTopBtn">⬆</button>
 </body>
 </html>

@@ -1,85 +1,275 @@
-<!-- html/hobby.html -->
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Anes Kadric - Hobbies</title>
-  <link rel="stylesheet" href="./css/style1.css" />
-  <link rel="stylesheet" href="./css/mobile.css" />
-  <script src="./js/features.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Anes Kadric | Athletics & Interests</title>
+
+    <link rel="stylesheet" href="portfolio.css">
+    <script src="portfolio.js" defer></script>
 </head>
+
 <body>
-  <header class="header">
-    <h1>Anes Kadric</h1>
-    <p><a href="mailto:kadrica@uindy.edu">kadrica@uindy.edu</a> | 513-641-8880</p>
-    <button id="darkModeToggle">🌙 Dark Mode</button>
-  </header>
 
-  <nav class="menu" role="tablist">
-    <a href="index.html" class="menu-item" role="tab">Info</a>
-    <a href="project.html" class="menu-item" role="tab">Projects</a>
-    <a href="hobby.html" class="menu-item active" role="tab">Hobbies</a>
-  </nav>
+    <header>
+        <nav>
+            <a class="brand" href="index.html">AK<span>.</span></a>
 
-  <main class="content">
-    <section id="hobby-tab" class="tab-content active" role="tabpanel">
-      <div class="image-section">
-        <img src="../img/IMG_5216.jpg" alt="Playing soccer" class="hobby-img" />
-      </div>
+            <div class="navlinks">
+                <a href="index.html">About</a>
+                <a href="project.html">Projects</a>
+                <a href="hobby.html" aria-current="page">Athletics & Interests</a>
+                <a href="mailto:kadrica@uindy.edu">Contact</a>
+            </div>
 
-      <div class="text-section">
-        <h2>Outside the Classroom ⚡</h2>
-        <p class="desktop-text">
-          Life isn’t just about coding and projects—I stay active, creative, and connected through
-          sports, gaming, travel, and spending time with friends.
-        </p>
-        <p class="mobile-text">
-          Outside class I enjoy sports, gaming, travel, and hanging out with friends.
-        </p>
+            <button id="theme" aria-label="Toggle dark mode">◐</button>
+        </nav>
+    </header>
 
-        <div class="card">
-          <h3>⚽ Sports & Fitness</h3>
-          <ul>
-            <li><strong>Soccer:</strong> Member of the University of Indianapolis Men’s Soccer Team.</li>
-            <li><strong>Golf & Pickleball:</strong> My favorite activities outside soccer to stay active.</li>
-          </ul>
+    <main>
+
+        <!-- Introduction -->
+        <section class="hero">
+
+            <div>
+                <p class="eyebrow">BEYOND THE CLASSROOM</p>
+
+                <h1>More Than Code<span>.</span></h1>
+
+                <p class="lead">
+                    Student-Athlete, Teammate & Lifelong Learner.
+                </p>
+
+                <p>
+                    Outside of computer science, athletics has been
+                    a major part of my life. Being a collegiate
+                    student-athlete has taught me discipline,
+                    leadership, accountability, and the importance
+                    of working toward a shared goal.
+                </p>
+
+                <p>
+                    I enjoy challenging myself both academically
+                    and athletically while continuing to grow
+                    personally and professionally.
+                </p>
+
+                <p class="availability">
+                    <i></i> 2023 GLVC Conference Champions
+                </p>
+            </div>
+
+            <div class="portrait">
+                <img src="../img/IMG_5216.jpg"
+                     data-alt="img/IMG_5216.jpg"
+                     alt="Anes Kadric playing collegiate soccer">
+
+                <span>University of Indianapolis Men's Soccer</span>
+            </div>
+
+        </section>
+
+        <!-- Athletic Highlights -->
+        <div class="stats">
+            <div>
+                <strong>NCAA</strong>
+                <small>Division II</small>
+            </div>
+
+            <div>
+                <strong>UIndy</strong>
+                <small>Men's Soccer</small>
+            </div>
+
+            <div>
+                <strong>2023</strong>
+                <small>GLVC Champions</small>
+            </div>
+
+            <div>
+                <strong>2023–Present</strong>
+                <small>Student-Athlete</small>
+            </div>
         </div>
 
-        <div class="card">
-          <h3>🎮 Gaming & Esports</h3>
-          <p>
-            In my downtime, I enjoy gaming with friends. My go-to titles include:
-          </p>
-          <ul>
-            <li>FIFA ⚽</li>
-            <li>Minecraft ⛏️</li>
-            <li>Fortnite 🏗️</li>
-            <li>PGA Tour ⛳</li>
-          </ul>
+        <!-- Soccer Experience -->
+        <section>
+            <p class="eyebrow">COLLEGIATE ATHLETICS</p>
+            <h2>My Soccer Career</h2>
+
+            <article class="card">
+                <h3>University of Indianapolis Men's Soccer</h3>
+
+                <p class="meta">
+                    NCAA Division II | August 2023 – Present
+                </p>
+
+                <p>
+                    Competing at the collegiate level has allowed
+                    me to develop valuable skills that extend
+                    beyond the soccer field.
+                </p>
+
+                <ul>
+                    <li>Member of the 2023 GLVC Championship-winning team.</li>
+                    <li>Balance academic, athletic, and professional responsibilities.</li>
+                    <li>Collaborate with teammates to achieve shared goals.</li>
+                    <li>Develop leadership and communication skills.</li>
+                    <li>Maintain discipline and perform under pressure.</li>
+                </ul>
+
+                <div class="tags">
+                    <span>Leadership</span>
+                    <span>Teamwork</span>
+                    <span>Discipline</span>
+                    <span>Communication</span>
+                    <span>Time Management</span>
+                    <span>Accountability</span>
+                </div>
+            </article>
+        </section>
+
+        <!-- Personal Interests -->
+        <section>
+            <p class="eyebrow">GET TO KNOW ME</p>
+            <h2>Personal Interests</h2>
+
+            <div class="grid">
+
+                <article class="card">
+                    <h3>Sports & Fitness</h3>
+
+                    <p>
+                        Staying active is an important part of my life.
+                        Outside of collegiate soccer, I enjoy working
+                        out, playing golf, and playing pickleball.
+                    </p>
+
+                    <div class="tags">
+                        <span>Soccer</span>
+                        <span>Fitness</span>
+                        <span>Golf</span>
+                        <span>Pickleball</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <h3>Technology & Gaming</h3>
+
+                    <p>
+                        I enjoy exploring new technologies and
+                        playing video games with friends in my
+                        free time. Gaming is also one of the
+                        reasons I enjoy interactive software
+                        and game development.
+                    </p>
+
+                    <div class="tags">
+                        <span>FIFA</span>
+                        <span>Fortnite</span>
+                        <span>Minecraft</span>
+                        <span>PGA Tour</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <h3>Travel & Culture</h3>
+
+                    <p>
+                        I enjoy traveling and experiencing different
+                        cultures. I have visited eight countries
+                        and travel to Bosnia during the summer
+                        to spend time with family and friends.
+                    </p>
+
+                    <p>
+                        Traveling throughout Europe has helped
+                        me appreciate different cultures and perspectives.
+                    </p>
+
+                    <div class="tags">
+                        <span>Travel</span>
+                        <span>Europe</span>
+                        <span>Bosnia</span>
+                        <span>Culture</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <h3>Friends & Community</h3>
+
+                    <p>
+                        I enjoy spending time with friends and
+                        family, meeting new people, and being
+                        involved in my community.
+                    </p>
+
+                    <p>
+                        Growing up in the Cincinnati area, I am
+                        also a passionate Cincinnati Bengals fan.
+                    </p>
+
+                    <div class="tags">
+                        <span>Community</span>
+                        <span>Family</span>
+                        <span>Cincinnati Bengals</span>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Community Service -->
+        <section>
+            <h2>Giving Back to the Community</h2>
+
+            <article class="card">
+                <h3>Community Service & Volunteering</h3>
+
+                <p class="meta">
+                    Matthew 25: Ministries & Fairfield High School
+                </p>
+
+                <ul>
+                    <li>Assisted with organizing food services for homeless community members.</li>
+                    <li>Repaired and redistributed bicycles to community members.</li>
+                    <li>Mentored a student with special needs at Fairfield Field Day Camp.</li>
+                </ul>
+            </article>
+        </section>
+
+        <!-- Languages -->
+        <section>
+            <h2>Languages</h2>
+
+            <div class="grid">
+                <article class="card">
+                    <h3>English</h3>
+                    <p>Fluent</p>
+                </article>
+
+                <article class="card">
+                    <h3>Bosnian</h3>
+                    <p>Fluent</p>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <strong>Anes Kadric</strong>
+
+        <div class="links">
+            <a href="https://www.linkedin.com/in/anes-kadric-88367232a">LinkedIn</a>
+            <a href="https://github.com/aneskadric">GitHub</a>
+            <a href="mailto:kadrica@uindy.edu">Email</a>
         </div>
 
-        <div class="card">
-          <h3>🌍 Travel & Culture</h3>
-          <p>
-            I love to travel and have visited <strong>8 different countries</strong>.  
-            Every summer I return to Bosnia to reconnect with family and friends, and I often
-            travel around Europe—Croatia’s beaches are among my favorites.
-          </p>
-        </div>
+        <small>© 2026 Anes Kadric. All rights reserved.</small>
+    </footer>
 
-        <div class="card">
-          <h3>🤝 Friends & Community</h3>
-          <p>
-            I enjoy hanging out with friends, doing spontaneous activities, and making lasting
-            memories together.  
-            Oh, and I’m a <strong>huge Cincinnati Bengals fan</strong>—never miss an NFL game! 🏈
-          </p>
-        </div>
-      </div>
-    </section>
-  </main>
 </body>
 </html>
-
-

@@ -1,102 +1,425 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Anes Kadric - Personal Info</title>
-  <link rel="stylesheet" href="./css/style1.css" />
-  <link rel="stylesheet" href="./css/mobile.css" />
-  <script src="./js/features.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Anes Kadric - Computer Science, Artificial Intelligence, Software Development and Professional Portfolio.">
+
+    <title>Anes Kadric | Professional Portfolio</title>
+
+    <link rel="stylesheet" href="portfolio.css">
+    <script src="portfolio.js" defer></script>
 </head>
+
 <body>
-  <header class="header">
-    <h1>Anes Kadric</h1>
-    <p><a href="mailto:kadrica@uindy.edu">kadrica@uindy.edu</a> | 513-641-8880</p>
-    <button id="darkModeToggle">🌙 Dark Mode</button>
-  </header>
 
-  <nav class="menu" role="tablist">
-    <a href="index.html" class="menu-item active" role="tab">Info</a>
-    <a href="project.html" class="menu-item" role="tab">Projects</a>
-    <a href="hobby.html" class="menu-item" role="tab">Hobbies</a>
-  </nav>
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <a class="brand" href="index.html">AK<span>.</span></a>
 
-  <main class="content">
-    <section id="info-tab" class="tab-content active placeholder" role="tabpanel">
-      <div class="image-section">
-        <img src="../img/IMG_7597.jpg" alt="Profile photo of Anes Kadric" class="profile-img" />
-        <p>Hello! I'm <strong>Anes Kadric</strong>, a junior at the University of Indianapolis majoring in
-            <strong>Computer Science</strong>.  
-            Along with my academic journey, I'm an athlete on the UIndy Men's Soccer Team, which has shaped my teamwork and leadership skills.</p>
-      </div>
+            <div class="navlinks">
+                <a href="index.html" aria-current="page">About</a>
+                <a href="project.html">Projects</a>
+                <a href="hobby.html">Athletics & Interests</a>
+                <a href="mailto:kadrica@uindy.edu">Contact</a>
+            </div>
 
+            <button id="theme" aria-label="Toggle dark mode">◐</button>
+        </nav>
+    </header>
 
-      <div class="text-section">
-        <h2 id="typingText"></h2>
+    <main>
 
+        <!-- Introduction -->
+        <section class="hero">
+            <div>
+                <p class="eyebrow">
+                    COMPUTER SCIENCE · AI · SOFTWARE DEVELOPMENT
+                </p>
 
-        <div class="card">
-          <h3>🎓 Education</h3>
-          <ul>
-            <li><strong>B.S. in Computer Science</strong>, University of Indianapolis <em>(Expected May 2027)</em></li>
-            <li><strong>Honors Diploma</strong>, Fairfield High School, Fairfield, OH</li>
-          </ul>
+                <h1>Anes Kadric<span>.</span></h1>
+
+                <p class="lead">
+                    Computer Science Senior, AI Trainer & Collegiate Student-Athlete.
+                </p>
+
+                <p>
+                    I am a Computer Science senior at the University of
+                    Indianapolis with experience in software development,
+                    artificial intelligence, web development, and data analysis.
+                    I enjoy solving technical problems, learning new technologies,
+                    and working with others to develop meaningful solutions.
+                </p>
+
+                <p>
+                    As an NCAA Division II student-athlete, I have developed
+                    strong leadership, communication, teamwork, and
+                    time-management skills that I bring into my professional career.
+                </p>
+
+                <p class="availability">
+                    <i></i> Seeking full-time opportunities in 2027
+                </p>
+
+                <div class="actions">
+                    <a class="primary" href="resume.pdf" target="_blank" rel="noopener">
+                        View Resume ↗
+                    </a>
+
+                    <a class="secondary" href="project.html">
+                        Explore Projects →
+                    </a>
+                </div>
+
+                <div class="links">
+                    <a href="https://www.linkedin.com/in/anes-kadric-88367232a"
+                       target="_blank" rel="noopener">LinkedIn ↗</a>
+
+                    <a href="https://github.com/aneskadric"
+                       target="_blank" rel="noopener">GitHub ↗</a>
+
+                    <a href="mailto:kadrica@uindy.edu">Email ↗</a>
+                </div>
+            </div>
+
+            <div class="portrait">
+                <img src="../img/IMG_7597.jpg"
+                     data-alt="img/IMG_7597.jpg"
+                     alt="Anes Kadric">
+
+                <span>Indianapolis, IN · Cincinnati, OH</span>
+            </div>
+        </section>
+
+        <!-- Career Highlights -->
+        <div class="stats">
+            <div>
+                <strong>2027</strong>
+                <small>Expected Graduation</small>
+            </div>
+
+            <div>
+                <strong>AI Trainer</strong>
+                <small>Handshake AI</small>
+            </div>
+
+            <div>
+                <strong>NCAA DII</strong>
+                <small>Student-Athlete</small>
+            </div>
+
+            <div>
+                <strong>2023</strong>
+                <small>GLVC Champion</small>
+            </div>
         </div>
 
-        <div class="card">
-          <h3>💻 Technical Skills</h3>
-          <ul>
-            <li><strong>Programming:</strong> C, C++, Python, HTML, SQL, Angular, Assembly</li>
-            <li><strong>Concepts:</strong> Data Structures, Algorithms, Object-Oriented Programming</li>
-            <li><strong>Software:</strong> RBOT, Arena, Fusion CAD</li>
-          </ul>
+        <!-- Professional Experience -->
+        <section>
+            <p class="eyebrow">MY PROFESSIONAL BACKGROUND</p>
+            <h2>Professional Experience</h2>
+
+            <article class="card">
+                <h3>AI Trainer | Handshake AI</h3>
+
+                <p class="meta">
+                    Remote · Contract | November 2026 – Present
+                </p>
+
+                <ul>
+                    <li>
+                        Participate in AI training projects focused on prompt
+                        development, model evaluation, and improving large
+                        language models (LLMs).
+                    </li>
+
+                    <li>
+                        Evaluate AI-generated responses for accuracy,
+                        logical reasoning, technical quality, and clarity.
+                    </li>
+
+                    <li>
+                        Develop and review image-based questions to assess
+                        AI visual reasoning, pattern recognition, and
+                        problem-solving capabilities.
+                    </li>
+
+                    <li>
+                        Apply computer science knowledge and analytical
+                        skills to identify model weaknesses and provide
+                        structured feedback.
+                    </li>
+                </ul>
+
+                <div class="tags">
+                    <span>Artificial Intelligence</span>
+                    <span>LLMs</span>
+                    <span>Prompt Development</span>
+                    <span>Model Evaluation</span>
+                </div>
+            </article>
+
+            <article class="card">
+                <h3>Associate | Adidas Outlet</h3>
+
+                <p class="meta">
+                    Monroe, OH | October 2022 – Present
+                </p>
+
+                <ul>
+                    <li>Assist customers and provide quality customer service.</li>
+                    <li>Handle customer transactions, returns, and exchanges.</li>
+                    <li>Organize inventory and maintain store presentation.</li>
+                    <li>Collaborate with team members in a fast-paced environment.</li>
+                </ul>
+
+                <div class="tags">
+                    <span>Communication</span>
+                    <span>Customer Service</span>
+                    <span>Teamwork</span>
+                </div>
+            </article>
+        </section>
+
+        <!-- Education -->
+        <section>
+            <p class="eyebrow">ACADEMIC BACKGROUND</p>
+            <h2>Education</h2>
+
+            <article class="card">
+                <h3>University of Indianapolis</h3>
+
+                <p class="meta">
+                    Indianapolis, IN | Expected May 2027
+                </p>
+
+                <p><strong>Bachelor of Science in Computer Science</strong></p>
+
+                <p>
+                    NCAA Division II Men's Soccer Student-Athlete.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>International University of Sarajevo</h3>
+
+                <p class="meta">
+                    Sarajevo, Bosnia and Herzegovina | Planned Start: Fall 2027
+                </p>
+
+                <p>
+                    <strong>Master of Science in Computer Science and Data Analytics</strong>
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>Fairfield High School</h3>
+                <p class="meta">Fairfield, OH</p>
+                <p>Honors Diploma</p>
+            </article>
+        </section>
+
+        <!-- Technical Skills -->
+        <section>
+            <p class="eyebrow">TECHNOLOGIES & TOOLS</p>
+            <h2>Technical Skills</h2>
+
+            <div class="grid">
+
+                <article class="card">
+                    <h3>Programming Languages</h3>
+
+                    <div class="tags">
+                        <span>Python</span>
+                        <span>C++</span>
+                        <span>C#</span>
+                        <span>Java</span>
+                        <span>JavaScript</span>
+                        <span>SQL</span>
+                        <span>Assembly</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <h3>Web Development</h3>
+
+                    <div class="tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Angular</span>
+                        <span>API Integration</span>
+                        <span>Responsive Design</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <h3>Developer Tools</h3>
+
+                    <div class="tags">
+                        <span>Git</span>
+                        <span>GitHub</span>
+                        <span>GitHub Pages</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <h3>Technical Concepts</h3>
+
+                    <div class="tags">
+                        <span>Data Structures</span>
+                        <span>Algorithms</span>
+                        <span>Object-Oriented Programming</span>
+                        <span>Artificial Intelligence</span>
+                        <span>Data Mining</span>
+                        <span>Quantum Computing</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <h3>Software Experience</h3>
+
+                    <div class="tags">
+                        <span>RBOT</span>
+                        <span>Arena</span>
+                        <span>Fusion CAD</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <h3>Professional Skills</h3>
+
+                    <div class="tags">
+                        <span>Leadership</span>
+                        <span>Communication</span>
+                        <span>Teamwork</span>
+                        <span>Problem-Solving</span>
+                        <span>Time Management</span>
+                        <span>Adaptability</span>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Completed Coursework -->
+        <section>
+            <p class="eyebrow">COMPUTER SCIENCE EDUCATION</p>
+            <h2>Completed Coursework</h2>
+
+            <div class="card">
+                <ul class="courses">
+                    <li>Introduction to Programming (Python)</li>
+                    <li>Introduction to Object-Oriented Programming (C++)</li>
+                    <li>Computer Architecture & Parallel Computing (C++, Assembly)</li>
+                    <li>Data Structures and Algorithms (C++)</li>
+                    <li>Computer Algorithms (C++)</li>
+                    <li>Database Systems (HTML, Java)</li>
+                    <li>GUI & Game Programming (HTML, SQL, APIs, JavaScript)</li>
+                    <li>Operating Systems (Python, C#, SQL)</li>
+                    <li>Data Encryption and Network Security (C++)</li>
+                    <li>Big Data Mining (Python, SQL)</li>
+                    <li>Programming Languages (Syntax, Semantics, Software Design)</li>
+                    <li>Quantum Computing</li>
+                    <li>Artificial Intelligence & Intelligent Systems</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Athletics -->
+        <section>
+            <p class="eyebrow">BEYOND THE CLASSROOM</p>
+            <h2>Leadership & Athletics</h2>
+
+            <article class="card">
+                <h3>NCAA Division II Men's Soccer</h3>
+
+                <p class="meta">
+                    University of Indianapolis | August 2023 – Present
+                </p>
+
+                <ul>
+                    <li>2023 GLVC Conference Champions.</li>
+                    <li>Balance collegiate athletics with academic and professional responsibilities.</li>
+                    <li>Develop strong leadership, teamwork, communication, and time-management skills.</li>
+                </ul>
+
+                <a href="hobby.html">Learn more about me →</a>
+            </article>
+        </section>
+
+        <!-- Volunteering -->
+        <section>
+            <h2>Community Service & Volunteering</h2>
+
+            <article class="card">
+                <h3>Matthew 25: Ministries & High School Field Day</h3>
+
+                <ul>
+                    <li>Assisted with organizing food services for homeless community members.</li>
+                    <li>Repaired bicycles and redistributed them to community members.</li>
+                    <li>Mentored a student with special needs at Fairfield Field Day Camp.</li>
+                </ul>
+            </article>
+        </section>
+
+        <!-- Languages -->
+        <section>
+            <h2>Languages</h2>
+
+            <div class="grid">
+                <article class="card">
+                    <h3>English</h3>
+                    <p>Fluent</p>
+                </article>
+
+                <article class="card">
+                    <h3>Bosnian</h3>
+                    <p>Fluent</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section>
+            <div class="card">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h2>Get In Touch</h2>
+
+                <p>
+                    I am interested in connecting with professionals and
+                    exploring opportunities in computer science, artificial
+                    intelligence, software development, and technology.
+                </p>
+
+                <div class="actions">
+                    <a class="primary" href="mailto:kadrica@uindy.edu">
+                        Contact Me
+                    </a>
+
+                    <a class="secondary" href="resume.pdf" download>
+                        Download Resume ↓
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <strong>Anes Kadric</strong>
+
+        <p>Computer Science | Artificial Intelligence | Technology</p>
+
+        <div class="links">
+            <a href="https://www.linkedin.com/in/anes-kadric-88367232a">LinkedIn</a>
+            <a href="https://github.com/aneskadric">GitHub</a>
+            <a href="mailto:kadrica@uindy.edu">Email</a>
         </div>
 
-        <div class="card">
-          <h3>🧑‍💼 Work Experience</h3>
-          <ul>
-            <li>
-              <strong>Adidas Outlet, Monroe OH (2022–Present)</strong><br>
-              Retail Associate – assisted customers, managed transactions, organized inventory.
-            </li>
-            <li>
-              <strong>The Back Porch, West Chester OH (April 2022 - August 2022)</strong><br>
-            Enforced game rules and ensured fair play during matches.
-            Monitored gameplay to resolve disputes and maintain a safe environment.
-            Communicated effectively with players and teams to explain decisions and calls.
+        <small>© 2026 Anes Kadric. All rights reserved.</small>
+    </footer>
 
-            </li>
-          </ul>
-        </div>
-
-        <div class="card">
-          <h3>📚 Relevant Coursework</h3>
-          <ul class="hover-list">
-            <li>Introduction to Programming (Python)</li>
-            <li>Object-Oriented Programming (C++)</li>
-            <li>Computer Architecture &amp; Parallel Computing (C++, Assembly)</li>
-            <li>Data Structures &amp; Algorithms (C++)</li>
-            <li>Computer Algorithms (C++)</li>
-            <li>Database Systems (SQL)</li>
-            <li>GUI &amp; Game Programming (C++)</li>
-            <li>Operating Systems (Python)</li>
-            <li>Data Encryption &amp; Network Security (C++)</li>
-            <li>Big Data Mining (Python &amp; SQL)</li>
-            <li>Networks &amp; Distributed Computing (Python)</li>
-            <li>Calculus and Analytic Geometry I</li>
-            <li>Discrete Mathematics</li>
-          </ul>
-        </div>
-
-        <div class="card">
-          <h3>🌐 Languages</h3>
-          <ul>
-            <li>English – Fluent</li>
-            <li>Bosnian – Fluent</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-  </main>
 </body>
 </html>
